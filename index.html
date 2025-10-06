@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Chronicle – Reporting & Entrepreneurship</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Lato:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">The<span>Chronicle</span></div>
+
+      <!-- Hamburger -->
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="video-background">
+      <iframe 
+        src="https://www.youtube.com/embed/ND1elxQmfPk?autoplay=1&mute=1&loop=1&playlist=ND1elxQmfPk&controls=0&showinfo=0&modestbranding=1"
+        frameborder="0" allow="autoplay; fullscreen" allowfullscreen>
+      </iframe>
+    </div>
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Where Journalism Meets Vision</h1>
+      <p>Exploring stories, innovations, and ideas that define the future of business and design.</p>
+      <a href="#" class="btn">Read the Latest</a>
+    </div>
+  </section>
+
+  <!-- Featured Articles -->
+  <section class="featured">
+    <div class="container">
+      <h2>Featured Articles</h2>
+      <div class="articles">
+        <article>
+          <img src="arch1.jpg" alt="Sustainable Architecture">
+          <div class="article-text">
+            <h3>The Rise of Sustainable Architecture</h3>
+            <p>Eco-conscious design is reshaping the world’s most ambitious skylines and city visions.</p>
+          </div>
+        </article>
+
+        <article>
+          <img src="building_a_successful_business.avif" alt="Entrepreneurship">
+          <div class="article-text">
+            <h3>Entrepreneurship in the Digital Era</h3>
+            <p>How modern innovators are merging technology, storytelling, and global reach.</p>
+          </div>
+        </article>
+
+        <article>
+          <img src="Thinking about becoming a smart city.avif" alt="Smart Cities">
+          <div class="article-text">
+            <h3>Inside the Future of Smart Cities</h3>
+            <p>How data-driven infrastructure is quietly transforming urban living.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 The Chronicle. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JS for Hamburger -->
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      hamburger.classList.toggle('toggle');
+    });
+  </script>
+</body>
+</html>
